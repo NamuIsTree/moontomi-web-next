@@ -155,13 +155,15 @@ export async function updateReview(params: {
 }): Promise<number> {
   const supabase = createClient();
 
+  const trimmedImageId = params.imageId?.trim();
+
   const { data, error } = await supabase.rpc("update_review", {
     p_review_id: params.reviewId,
     p_title: params.title,
     p_writer: params.writer,
     p_type: params.type,
     p_description: params.description,
-    p_image_id: params.imageId ?? "",
+    p_image_id: trimmedImageId ? trimmedImageId : null,
     p_content: params.content,
     p_password: params.password,
   });

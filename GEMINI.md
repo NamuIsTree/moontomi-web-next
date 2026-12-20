@@ -19,6 +19,7 @@
   - **음평회 상세 회차 빠른 이동(`LectureEpisodeSwitcher`)**: `/lecture/[id]`에서 앨범명을 클릭하면 `XXX회 - 아티스트 (앨범명)` 형식의 스크롤·검색 가능한 회차 전환 드롭다운이 열리며, 현재 회차 자동 중앙 스크롤 및 이전/다음 회차 퀵 이동을 지원합니다.
   - **1 음평회 1 한줄평 원칙**: 이미 본인이 작성한 한줄평이 있는 음평회에서 `POST YOUR COMMENT`(또는 `/comment/create/[id]`) 진입 시 안내 모달 후 기존 한줄평 수정 페이지(`/comment/edit/[commentId]`)로 이동합니다.
   - **표시 닉네임 수정 허용 & 이모지 피커**: 한줄평 작성 시뿐만 아니라 수정 시에도 표시 닉네임(`writer`)을 자유롭게 변경할 수 있으며, `emoji-picker-react` 기반 전체 이모지 선택기를 제공합니다.
+  - **칼럼 수정 시 대표 썸네일 보존**: 칼럼 수정(`updateReview` / `update_review` RPC) 시 새 썸네일을 선택하지 않으면 `p_image_id: null`을 전달하며, DB RPC(`public.update_review`)도 `COALESCE(NULLIF(BTRIM(p_image_id), ''), image_id)`로 빈 문자열·NULL 입력 시 기존 `image_id`를 유지합니다.
   - 평점 랭킹 산정 시 컴필레이션 시즌(`season_id = 8`)은 제외합니다.
   - 장르 체계에서 `K-POP`은 `Korean POP`(`category = 'POP'`, `name = 'Korean'`)으로 통합 관리합니다.
 

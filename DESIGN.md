@@ -153,7 +153,7 @@ MOONTOMI의 시각 시스템은 레코드 숍의 스탬프가 찍힌 아날로�
   - 공통: `html`, `body`, `AppShell`의 `<main>`, `PageContainer`에 `min-w-0 max-w-full overflow-x-clip`을 적용하여 모바일 뷰포트(`100vw`) 초과 및 줌아웃 현상을 방지합니다.
   - `wide` (`max-w-[1160px]`): 홈 화면 (`pt-2 sm:pt-3`으로 상단 여백 최소화)
   - `archive` (`max-w-[1080px]`): 아카이브 브라우저 (데스크톱 좌측 스티키 상세 배너 + 우측 검색/별점 범위 `0.0~5.0` 필터 및 리스트·그리드, 모바일 상단 접이식 미니 플레이어 및 `공유` 버튼 우측 투고일 표기)
-  - `reading` (`max-w-[820px]`): 음평회 목록/상세, 칼럼 목록/상세(`.editorial-prose` 내 인라인 이미지 `max-width: calc(100% - 24px)` 및 모바일 좌우 마진 `0` 적용), 한줄평 둘러보기(`LookupCommentRow` 이탤릭 앨범명 우측 잘림 방지 `pr-1.5`)
+  - `reading` (`max-w-[820px]`): 음평회 목록/상세, 칼럼 목록/상세/에디터(`.editorial-prose` 내 인라인 이미지 `max-width: calc(100% - 24px)` 및 모바일 좌우 마진 `0` 적용, 수정 폼에서 새 썸네일 미선택 시 기존 대표 썸네일 프리뷰·저장값 유지), 한줄평 둘러보기(`LookupCommentRow` 이탤릭 앨범명 우측 잘림 방지 `pr-1.5`)
   - `form` (`max-w-[640px]`): 한줄평 작성 및 수정 폼 (`emoji-picker-react` 이모지 선택기 포함)
 
 ## Components

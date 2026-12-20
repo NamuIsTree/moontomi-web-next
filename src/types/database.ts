@@ -528,7 +528,7 @@ export type Database = {
         Args: {
           p_content: string
           p_description: string
-          p_image_id?: string
+          p_image_id?: string | null
           p_password: string
           p_review_id: number
           p_title: string
